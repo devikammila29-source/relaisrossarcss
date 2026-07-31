@@ -1,0 +1,347 @@
+*{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        @media(max-width:680px){
+            section{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            #box a{
+                display: none;
+            }
+            .seven .seven1{
+                display:none;
+            }
+        }
+        #box{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+            width: 100%;
+        }
+        a{
+            text-decoration: none;
+            color:black;
+            margin-left:10px;
+            border-radius:3px;
+            margin-left: 150px;
+        }
+        svg{
+            margin-left: 50px;
+        }
+       svg{
+            height: 100px;
+            width:200px;
+            align-items: center;
+        }
+        .one{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .one div{
+            /* height: 550px; */
+            width: 33%;
+        }
+        .one11{
+            font-size: 120px;
+            padding-top: 250px;
+            color:olive;
+            padding-left: 20px;
+        }
+        .one2 img{
+            height: 500px;
+            width:100%;
+        }
+        .one2 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .one2 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .one3{
+            padding-top: 300px;
+        }
+        .one3 .dd{
+            padding-top:100px;
+        }
+        .two{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;  
+            gap:20px;
+            padding: 20px;
+        } 
+        .two div{
+            /* height: 550px; */
+            width: 33%;
+        }
+         .two11 img{
+            height: 500px;
+            width:100%;
+            border-radius: 10px;
+        }
+        .two11 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .two11 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .dd{
+            padding: 100px;
+            padding-left: 50px;
+        }
+         .two3 img{
+            height: 500px;
+            width:100%;
+            border-radius: 10px;
+        }
+        .two3 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .two3 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .three{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;  
+            gap:10px;
+            padding: 20px;
+        } 
+        .three div{
+            /* height: 550px; */
+            width: 30%;
+        }
+        .three img{
+            height: 300px;
+            width:70%;
+        }
+        .three img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .three img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .three11 img{
+            height: 120px;
+            width:70%;
+        }
+        .three11 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .three11 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .four{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .four div{
+            /* height: 550px; */
+            width:100%;
+        }
+        .four2 img{
+            height:100vh;
+            width: 100%;
+            /* padding: 20px; */
+        }
+       .four2 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .four2 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .five{
+            /* height: 400px; */
+            width:100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap:20px;
+            padding: 20px;
+            margin-left: 100px;
+        }
+        .five div{
+            /* height: 550px; */
+            width: 40%;
+        }
+        .ad{
+          padding: 40px;
+        }
+        .six{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap:20px;
+            padding: 20px;
+        }
+        .six div{
+            /* height: 550px; */
+            width: 33%;
+        }
+        .six11 img{
+           height: 500px;
+           width:100%;
+           border-radius: 10px; 
+        }
+        .six11 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .six11 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .six11 img{
+           height: 500px;
+           width:100%;
+           border-radius: 10px; 
+        }
+        .six22 img{
+           height: 500px;
+           width:100%;
+           border-radius: 10px; 
+        }
+        .six22 img:hover{
+            transform: scale(0.8);
+            transition: all 2s;
+        }
+        .six22 img:hover{
+            box-shadow: 0 10px 25px;
+        }
+        .bb{
+           padding: 50px; 
+        }
+        .seven{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .seven div{
+            /* height: 550px; */
+            width: 33%;
+        }
+        .seven1{
+            width: 600px;
+            height: 300px;
+            background-color: rgb(230, 239, 241);
+            text-align: center;
+            border-radius: 5px;
+            margin: 30px;
+        }
+        .pp{
+            padding: 70px;
+            padding-top: 10px;
+        }
+        .seven1 .p{
+            font-size:30px;
+            padding-top: 10px;
+            margin-bottom: 50px;
+        }
+        .eight{
+            display: flex;
+            justify-content:space-around;
+            align-items: center;
+            width: 100%;
+            /* height: 500px; */
+            border-radius: 10px;
+            padding-bottom: 10px;
+           margin-top: 50px;
+           text-align: center;
+        }
+        .eight .hhh{
+            font-size: 10px;
+        }
+        .eight .head{
+            font-size: 30px;
+            line-height: 100px;
+        }
+        .eight .p{
+            font-size: 20px;
+        }
+        .eight .small{
+            font-size: 17px;
+        }
+        .eight .left{
+            padding-left: 350px;
+            font-size: 20px;
+        }
+         .ten{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            width:100%;
+            /* height: 300px; */
+            color: green;
+            border-radius: 10px;
+            padding-bottom: 10px;
+            margin-top: 70px;
+            text-align: center;
+            gap:10px; 
+        }
+        .ten1 table{
+            width:500px;
+            height: 200px;
+        }
+        .tenrrr{
+            height: 250px;
+            width: 450px;
+            margin-left: 150px;
+        }
+        .gg{
+            padding-right: 150px;
+        }
+        .zz{
+            padding-left: 350px;
+            padding-bottom: 100px;
+        }
+        .tenrrr img{
+            height: 250px;
+            width:450px;
+            border-radius: 10px;
+            padding: 10px;
+            margin-left: 50px;
+        }
+        
+        
+        .tenrrr a{
+           margin-left: 20px;
+        }
+        .tenttt{
+            /* height: 400px; */
+            width:100%;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding-bottom: 100px;
+            padding: 100px;
+        }
+        .tenfooter{
+            height: 200px;
+            width:100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .tenfooter div{
+            color:gray;
+        }
